@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: mi-sitio-php
+    name: rf_studiodigital
     env: docker
     plan: free
     dockerfilePath: ./Dockerfile

@@ -1,11 +1,6 @@
-# Imagen base con PHP y Apache
 FROM php:8.2-apache
-
-# Copiar archivos al contenedor
 COPY . /var/www/html/
-
-# Exponer el puerto
+RUN chmod -R 755 /var/www/html
+RUN chown -R www-data:www-data /var/www/html
 EXPOSE 10000
-
-# Iniciar Apache
 CMD ["apache2-foreground"]
